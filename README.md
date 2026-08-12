@@ -2,7 +2,7 @@
 
 ## IoT Water Infrastructure Monitoring and AI-Ready Data Platform
 
-Geotek Monitor  v.1.0.2 is a water infrastructure monitoring system developed by Geotek Water Solutions Ltd in furtherance of the AI for Climate Resilience project funded by Klarna through Milkywire.
+Geotek Monitor  v.1.0.2 is a water infrastructure monitoring system developed by Geotek Water Solutions Ltd
 
 The system combines ESP32-based field devices, SIM800L mobile connectivity, environmental sensors, persistent flash storage, Supabase, and the Geotek Monitor Dashboard.
 
